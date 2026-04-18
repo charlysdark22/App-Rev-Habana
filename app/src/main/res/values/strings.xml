@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">App Rev Habana</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="renew">Renovar Anuncios</string>
+    <string name="schedule_renewal">Programar Renovación Automática</string>
+    <string name="every_24_hours">Cada 24 horas</string>
+    <string name="save_credentials">Guardar Credenciales</string>
+</resources>
